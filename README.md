@@ -17,16 +17,4 @@ The program loops through each character of the password and keeps a count of ho
 - **Score 3 or 4**: Medium
 - **Score 5**: Strong
 
-## Requirements
-- A C++ compiler (like `g++`)
-- `zenity` (for the graphical pop-up on Linux)
 
-## How to Run
-1. Compile the program:
-   ```bash
-   g++ checker.cpp -o checker
-   ```
-2. Run it:
-   ```bash
-   ./checker
-   ```
